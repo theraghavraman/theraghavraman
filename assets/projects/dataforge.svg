@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-labelledby="t d">
+<title id="t">DataForge</title><desc id="d">A mapping canvas: a source splits into an expression and an aggregator, which join into a target while data flows along the links.</desc>
+<style>.pulse{animation:pulse 1.8s ease-out infinite}@keyframes pulse{from{transform:scale(1);opacity:.7}to{transform:scale(2.6);opacity:0}}.flow{stroke-dasharray:4 8;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}.f1{animation-delay:-.6s}.n{animation:n 3.6s ease-in-out infinite}@keyframes n{0%,100%{fill:#A9A1E8}12%,30%{fill:#7FA8FF}}.n1{animation-delay:.6s}.n2{animation-delay:1.2s}.tg{animation:tg 3.6s ease-in-out 1.8s infinite}@keyframes tg{0%,100%{fill:#A9A1E8}12%,40%{fill:#5B8CFF}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="560" height="200" rx="18" fill="#ECEAFF"/>
+<g transform="translate(36 38)"><circle r="5" fill="#5B8CFF" class="pulse"/><circle r="5" fill="#5B8CFF"/></g>
+<text x="50" y="43" fill="#5F5A94" font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600">live</text>
+<text x="28" y="142" fill="#1F1B4D" font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-.5">DataForge</text>
+<text x="28" y="168" fill="#2A4FB8" font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600">visual ETL studio</text>
+<g transform="translate(360 24)"><rect width="176" height="152" rx="14" fill="#D9D4FF"/>
+<g fill="none" stroke="#A9A1E8" stroke-width="3" stroke-linecap="round"><path d="M54 76C60 76 59 36 65 36"/><path d="M54 76C60 76 59 116 65 116"/><path d="M111 36C117 36 116 76 122 76"/><path d="M111 116C117 116 116 76 122 76"/></g>
+<g fill="none" stroke="#5B8CFF" stroke-width="3" stroke-linecap="round"><path class="flow" d="M54 76C60 76 59 36 65 36"/><path class="flow" d="M54 76C60 76 59 116 65 116"/><path class="flow f1" d="M111 36C117 36 116 76 122 76"/><path class="flow f1" d="M111 116C117 116 116 76 122 76"/></g>
+<g font-family="ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" fill="#1F1B4D" text-anchor="middle">
+<rect class="n" x="8" y="62" width="46" height="28" rx="6" fill="#A9A1E8"/><text x="31" y="80">SRC</text>
+<rect class="n n1" x="65" y="22" width="46" height="28" rx="6" fill="#A9A1E8"/><text x="88" y="40">EXP</text>
+<rect class="n n1" x="65" y="102" width="46" height="28" rx="6" fill="#A9A1E8"/><text x="88" y="120">AGG</text>
+<rect class="tg" x="122" y="62" width="46" height="28" rx="6" fill="#A9A1E8"/><text x="145" y="80">SCD2</text>
+</g>
+</g></svg>

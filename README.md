@@ -44,25 +44,10 @@ The cards below link to live demos and source. The document Q&A system below the
       <p><a href="https://theraghavraman.github.io/codeproof/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/codeproof">Source</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://theraghavraman.github.io/omni_suite_light/"><img src="./assets/projects/omniconverter.svg" width="100%" alt="OmniConverter Studio, open the live app" /></a>
-      <p>A private file and data toolkit for PDF, OCR, media and format conversion in the browser, with optional local Python and desktop engines.</p>
-      <p><sub>JavaScript, Python, Electron</sub></p>
-      <p><a href="https://theraghavraman.github.io/omni_suite_light/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/omni_suite_light">Source</a></p>
-      <p>Published as a <a href="https://github.com/theraghavraman/omni_suite_light/pkgs/container/omni_suite_light">container image on GHCR</a> and the <a href="https://github.com/theraghavraman/omni_suite_light/pkgs/npm/omni-universal-data-studio">omni-universal-data-studio npm package</a>.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/space/"><img src="./assets/projects/space.svg" width="100%" alt="SPACE, open the live app" /></a>
       <p>An interactive observatory for exploring space-mission datasets.</p>
       <p><sub>JavaScript</sub></p>
       <p><a href="https://theraghavraman.github.io/space/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/space">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://theraghavraman.github.io/mindgames/"><img src="./assets/projects/mindgames.svg" width="100%" alt="Mind Games, open the live app" /></a>
-      <p>Sudoku variants, logic puzzles and brain games in the browser.</p>
-      <p><sub>HTML, JavaScript, CSS</sub></p>
-      <p><a href="https://theraghavraman.github.io/mindgames/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/mindgames">Source</a></p>
     </td>
   </tr>
 </table>

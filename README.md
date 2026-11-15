@@ -68,7 +68,7 @@ The cards below link to live demos and source. The document Q&A system below the
 
 ### Document retrieval: RAG Document Q&A
 
-A FastAPI service that ingests documents and indexes their chunks with FAISS. Its retrieval code combines vector search with BM25 and returns source identifiers for cited answers. The [source](https://github.com/theraghavraman/rag-document-qa-production), [retrieval implementation](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py), and [local setup](https://github.com/theraghavraman/rag-document-qa-production#start-a-local-demo) are public. Its README states that live external-service integration and load testing have not yet been verified.
+A FastAPI service that ingests documents and indexes their chunks with FAISS. Its retrieval code combines vector search with BM25 and returns source identifiers for cited answers. The [source](https://github.com/theraghavraman/rag-document-qa-production), [retrieval implementation](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py), and [local setup](https://github.com/theraghavraman/rag-document-qa-production#start-a-local-demo) are public. The Docker Compose demo has been run end to end against local models; its README lists what has and hasn't been tested.
 
 <details>
   <summary><strong>Still curious? Two more to poke at</strong></summary>

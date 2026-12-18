@@ -52,12 +52,6 @@ The cards below link to live demos and source. The document Q&A system below the
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://theraghavraman.github.io/omni_suite_light/"><img src="./assets/projects/omniconverter.svg" width="100%" alt="OmniConverter Studio, open the live app" /></a>
-      <p>A private file and data toolkit for PDF, OCR, media and format conversion in the browser, with optional local Python and desktop engines.</p>
-      <p><sub>JavaScript, Python, Electron</sub></p>
-      <p><a href="https://theraghavraman.github.io/omni_suite_light/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/omni_suite_light">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/space/"><img src="./assets/projects/space.svg" width="100%" alt="SPACE, open the live app" /></a>
       <p>An interactive observatory for exploring space-mission datasets.</p>
       <p><sub>JavaScript</sub></p>
@@ -139,11 +133,12 @@ A FastAPI service that ingests documents and indexes their chunks with FAISS. It
 
 - Oracle Cloud Infrastructure 2024 Generative AI Certified Professional
 - Informatica IDMC Foundation
-- Databricks Generative AI Fundamentals
-- Google Advanced Data Analytics
-- AWS Cloud Quest: Cloud Practitioner
-- Snowflake Data Warehousing Workshop
-- Confluent Fundamentals: Apache Kafka
+- Informatica Cloud Data Integration for PowerCenter Developers
+- [AMD ROCm Certified Associate](https://www.credly.com/badges/a0c24ee3-758a-4e4f-b839-33b099bc0453)
+
+**Badges:** [Snowflake Data Engineering Workshop](https://achieve.snowflake.com/51a57e43-9045-4529-b291-dee980e4e4f9) · Snowflake Data Warehousing Workshop · [Confluent Fundamentals: Apache Kafka](https://certificates.confluent.io/7b0ab75d-5915-42f3-9eae-5d4afda53517) · [Palantir Foundry & AIP Builder Foundations](https://verify.skilljar.com/c/fxbu5t5dev6j) · [Claude Partner Badge: Claude Code](https://www.credly.com/badges/91eb1ece-f467-489d-ad9b-46431fe68bab)
+
+Credentials are on [Credly](https://www.credly.com/users/raghav-raman/), and the full list is on my [portfolio](https://theraghavraman.github.io/the_raghav_raman/#certifications).
 
 <p align="center">
   <br />

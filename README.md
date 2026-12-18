@@ -24,25 +24,33 @@ The cards below link to live demos and source. The document Q&A system below the
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://theraghavraman.github.io/dataforge/"><img src="./assets/projects/dataforge.svg" width="100%" alt="DataForge, open the live app" /></a>
+      <p>A visual ETL designer in the style of an enterprise mapping tool, running entirely in the browser. Mappings with joiners, lookups, routers and SCD Type 1/2 compile to SQL and run locally on DuckDB-WASM, with column-level lineage, a workflow designer and export to Snowflake SQL, PySpark or dbt.</p>
+      <p><sub>JavaScript, DuckDB-WASM, SQL, IndexedDB</sub></p>
+      <p><a href="https://theraghavraman.github.io/dataforge/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/dataforge">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/etl-validation-toolkit/"><img src="./assets/projects/etlguard.svg" width="100%" alt="ETLGuard, open the live app" /></a>
       <p>A Python data-quality toolkit for CSV, Excel and API feeds. Pydantic validation, rejected-row reports, transactional MySQL loads, SCD Type 2 history and safe batch retries. The browser demo runs the same validator through Pyodide.<br /><br />See the repository’s CI and release notes for current test and compatibility results.</p>
       <p><sub>Python, Pydantic, SQLAlchemy, MySQL, Pytest, Pyodide</sub></p>
       <p><a href="https://theraghavraman.github.io/etl-validation-toolkit/">Try the demo</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/etl-validation-toolkit">Source</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/etl-validation-toolkit/blob/main/docs/design-decisions.md">Design decisions</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/etl-validation-toolkit/releases/latest">Latest release</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://theraghavraman.github.io/redata/"><img src="./assets/projects/redata.svg" width="100%" alt="ReData, open the live app" /></a>
-      <p>A data-ingestion engine on DuckDB. Full, append and upsert syncs from Postgres, MySQL, SQL Server, Snowflake, S3 and REST APIs, with saved cursor state, schema-drift handling, a CLI and a FastAPI API. A browser workspace on top profiles, queries and charts the staged tables.</p>
-      <p><sub>Python, DuckDB, Apache Arrow, FastAPI, JavaScript</sub></p>
-      <p><a href="https://theraghavraman.github.io/redata/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/redata">Source</a></p>
-    </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://theraghavraman.github.io/redata/"><img src="./assets/projects/redata.svg" width="100%" alt="ReData, open the live app" /></a>
+      <p>A data-ingestion engine that keeps copies of database tables, file drops and APIs current in DuckDB. It tracks where each sync stopped, handles schema drift, and supports full, append and upsert syncs, with a CLI, scheduler and browser workspace.</p>
+      <p><sub>Python, DuckDB, Apache Arrow, FastAPI, SQL</sub></p>
+      <p><a href="https://theraghavraman.github.io/redata/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/redata">Source</a></p>
+    </td>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/codeproof/"><img src="./assets/projects/codeproof.svg" width="100%" alt="CodeProof, open the live app" /></a>
       <p>A local-first code verification lab: static checks, sandboxed test runs, Python grammar checks, SBOM generation and supply-chain audits.</p>
       <p><sub>JavaScript, TypeScript, Pyodide, GitHub Actions</sub></p>
       <p><a href="https://theraghavraman.github.io/codeproof/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/codeproof">Source</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/space/"><img src="./assets/projects/space.svg" width="100%" alt="SPACE, open the live app" /></a>
       <p>An interactive observatory for exploring space-mission datasets.</p>
@@ -54,16 +62,14 @@ The cards below link to live demos and source. The document Q&A system below the
 
 ### Document retrieval: RAG Document Q&A
 
-A FastAPI service that ingests documents and indexes their chunks with FAISS. Its retrieval code combines vector search with BM25 and returns source identifiers for cited answers. The [source](https://github.com/theraghavraman/rag-document-qa-production), [retrieval implementation](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py), and [local setup](https://github.com/theraghavraman/rag-document-qa-production#start-a-local-demo) are public. Its README states that live external-service integration and load testing have not yet been verified.
+A FastAPI service that ingests documents and indexes their chunks with FAISS. Its retrieval code combines vector search with BM25 and returns source identifiers for cited answers. The [source](https://github.com/theraghavraman/rag-document-qa-production), [retrieval implementation](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py), and [local setup](https://github.com/theraghavraman/rag-document-qa-production#start-a-local-demo) are public. The Docker Compose demo has been run end to end against local models; its README lists what has and hasn't been tested.
 
 <details>
-  <summary><strong>Still curious? Four more to poke at</strong></summary>
+  <summary><strong>Still curious? Two more to poke at</strong></summary>
   <br />
   <ul>
-    <li><a href="https://theraghavraman.github.io/sandbox/">Redmark Forge Sandbox</a>: steganography and data encoding (<a href="https://github.com/theraghavraman/sandbox">source</a>)</li>
-    <li><a href="https://theraghavraman.github.io/periodic_tabularasa/">TabulaRasa</a>: an interactive periodic table (<a href="https://github.com/theraghavraman/periodic_tabularasa">source</a>)</li>
-    <li><a href="https://theraghavraman.github.io/philosophy-quote-visualizer/">PHILOGRAPH</a>: a philosophy quote visualizer (<a href="https://github.com/theraghavraman/philosophy-quote-visualizer">source</a>)</li>
-    <li><a href="https://theraghavraman.github.io/princeofparadox/">Prince of Paradox</a>: a thought engine (<a href="https://github.com/theraghavraman/princeofparadox">source</a>)</li>
+    <li><a href="https://theraghavraman.github.io/sandbox/">Redmark Forge Sandbox</a>: steganography, cryptography and data encoding (<a href="https://github.com/theraghavraman/sandbox">source</a>)</li>
+    <li><a href="https://theraghavraman.github.io/mindgames/">Mind Games</a>: Sudoku variants, logic puzzles and brain games (<a href="https://github.com/theraghavraman/mindgames">source</a>)</li>
   </ul>
 </details>
 

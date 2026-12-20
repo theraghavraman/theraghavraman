@@ -13,25 +13,23 @@
 
 ## What I do
 
-I’m a Senior Software Engineer in data engineering at Capgemini, working on ETL and data integration. That covers everything from keeping scheduled loads healthy to designing SCD Type 1/2, file-processing and hierarchy-parsing pipelines. My everyday stack is Informatica IICS/IDMC, PowerCenter, SSIS, Azure Synapse, Oracle, DB2 and SQL.
+I’m Raghav Raman, a Senior Software Engineer at Capgemini. I build and maintain ETL pipelines for scheduled loads, file processing, hierarchy parsing, and slowly changing dimensions (Types 1 and 2). I work with Informatica IICS/IDMC, PowerCenter, SSIS, Azure Synapse, Snowflake, Oracle, DB2, and SQL.
 
-After hours I build browser-based data tools and Python services, including a document Q&A system using FastAPI, LangChain, RAG and FAISS.
+I also build browser tools and Python services for moving, validating, and searching data.
 
-## Things I’ve built
-
-The cards below link to live demos and source. The document Q&A system below them is source available, with local setup instructions.
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/dataforge/"><img src="./assets/projects/dataforge.svg" width="100%" alt="DataForge, open the live app" /></a>
-      <p>A visual ETL designer in the style of an enterprise mapping tool, running entirely in the browser. Mappings with joiners, lookups, routers and SCD Type 1/2 compile to SQL and run locally on DuckDB-WASM, with column-level lineage, a workflow designer and export to Snowflake SQL, PySpark or dbt.</p>
-      <p><sub>JavaScript, DuckDB-WASM, SQL, IndexedDB</sub></p>
-      <p><a href="https://theraghavraman.github.io/dataforge/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/dataforge">Source</a></p>
+      <p>Design ETL mappings visually, compile them to SQL, and run them in the browser with DuckDB-WASM. The studio traces column lineage and exports to Snowflake SQL, PySpark, or dbt. A separate FastAPI team server supports shared projects and scheduled jobs.</p>
+      <p><sub>JavaScript, DuckDB-WASM, SQL, Python, FastAPI</sub></p>
+      <p><a href="https://theraghavraman.github.io/dataforge/">Open the studio</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/dataforge">Source</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/dataforge#running-the-team-server">Team server setup</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/etl-validation-toolkit/"><img src="./assets/projects/etlguard.svg" width="100%" alt="ETLGuard, open the live app" /></a>
-      <p>A Python data-quality toolkit for CSV, Excel and API feeds. Pydantic validation, rejected-row reports, transactional MySQL loads, SCD Type 2 history and safe batch retries. The browser demo runs the same validator through Pyodide.<br /><br />See the repository’s CI and release notes for current test and compatibility results.</p>
+      <p>Validate CSV, Excel, and API feeds before loading them into MySQL. ETLGuard reports the field and reason for each rejected row and supports transactional loads, SCD Type 2 history, and batch retries. The browser demo runs the Python validator through Pyodide.</p>
       <p><sub>Python, Pydantic, SQLAlchemy, MySQL, Pytest, Pyodide</sub></p>
       <p><a href="https://theraghavraman.github.io/etl-validation-toolkit/">Try the demo</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/etl-validation-toolkit">Source</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/etl-validation-toolkit/blob/main/docs/design-decisions.md">Design decisions</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/etl-validation-toolkit/releases/latest">Latest release</a></p>
     </td>
@@ -39,13 +37,13 @@ The cards below link to live demos and source. The document Q&A system below the
   <tr>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/redata/"><img src="./assets/projects/redata.svg" width="100%" alt="ReData, open the live app" /></a>
-      <p>A data-ingestion engine that keeps copies of database tables, file drops and APIs current in DuckDB. It tracks where each sync stopped, handles schema drift, and supports full, append and upsert syncs, with a CLI, scheduler and browser workspace.</p>
+      <p>Sync database tables, files, and API responses into DuckDB. ReData saves its place between runs, handles schema changes, and supports full refresh, append, and upsert. Its browser workspace lets you query and chart the results.</p>
       <p><sub>Python, DuckDB, Apache Arrow, FastAPI, SQL</sub></p>
-      <p><a href="https://theraghavraman.github.io/redata/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/redata">Source</a></p>
+      <p><a href="https://theraghavraman.github.io/redata/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/redata">Source</a> &nbsp;|&nbsp; <a href="https://doi.org/10.5281/zenodo.23314956">Cite v0.1.0</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/codeproof/"><img src="./assets/projects/codeproof.svg" width="100%" alt="CodeProof, open the live app" /></a>
-      <p>A local-first code verification lab: static checks, sandboxed test runs, Python grammar checks, SBOM generation and supply-chain audits.</p>
+      <p>Run static checks and sandboxed tests, check Python syntax, generate software bills of materials, and review dependencies.</p>
       <p><sub>JavaScript, TypeScript, Pyodide, GitHub Actions</sub></p>
       <p><a href="https://theraghavraman.github.io/codeproof/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/codeproof">Source</a></p>
     </td>
@@ -66,9 +64,10 @@ The cards below link to live demos and source. The document Q&A system below the
   </tr>
 </table>
 
-### Document retrieval: RAG Document Q&A
+### Document retrieval and desktop recording
 
-A FastAPI service that ingests documents and indexes their chunks with FAISS. Its retrieval code combines vector search with BM25 and returns source identifiers for cited answers. The [source](https://github.com/theraghavraman/rag-document-qa-production), [retrieval implementation](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py), and [local setup](https://github.com/theraghavraman/rag-document-qa-production#running-it) are public. The Docker Compose demo has been run end to end against local models; its README lists what has and hasn't been tested.
+- **RAG Document Q&A** is a FastAPI service that combines FAISS vector search with BM25 to retrieve passages for answers with source citations. The Docker Compose demo was tested end to end with local models. [Source](https://github.com/theraghavraman/rag-document-qa-production) · [Retrieval code](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py) · [Local setup](https://github.com/theraghavraman/rag-document-qa-production#running-it)
+- **IDRA** records consented desktop sessions locally, aligns screen video with input events, and lets reviewers export task datasets for computer-use research. [Source and local setup](https://github.com/theraghavraman/IDRA#running-from-source)
 
 <details>
   <summary><strong>Still curious? Two more to poke at</strong></summary>

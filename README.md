@@ -39,13 +39,13 @@ I also build browser tools and Python services for moving, validating, and searc
       <a href="https://snapcraft.io/flexplayer"><img src="./assets/projects/flexplayer.svg" width="100%" alt="FlexPlayer, open its Snap Store page" /></a>
       <p>A video and music player for Android, macOS, Windows, and Linux. It has a folder library, subtitles, DLNA media servers, network streams, chapters, and an equalizer. CI runs 97 unit tests and builds the packages.</p>
       <p><sub>Dart, Flutter, mpv, Snapcraft, GitHub Actions</sub></p>
-      <p><a href="https://snapcraft.io/flexplayer">Snap Store</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/flexplayer/releases/latest">Download</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/flexplayer">Source</a></p>
+      <p><a href="https://theraghavraman.github.io/flexplayer/">Live site</a> &nbsp;|&nbsp; <a href="https://snapcraft.io/flexplayer">Snap Store</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/flexplayer/releases/latest">Download</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/flexplayer">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://snapcraft.io/leafcog"><img src="./assets/projects/leafcog.svg" width="100%" alt="Leafcog, open its Snap Store page" /></a>
       <p>A PDF workbench for Linux, macOS, and Windows, built on the open-source <a href="https://github.com/kompheak7711/PDFKraft">PDFKraft</a>. I added exact-resolution capture of pages and regions to image or PDF, and a browser extension that captures web pages.</p>
       <p><sub>Rust, egui, JavaScript, Snapcraft, GitHub Actions</sub></p>
-      <p><a href="https://snapcraft.io/leafcog">Snap Store</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/leafcog/releases/latest">Download</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/leafcog">Source</a></p>
+      <p><a href="https://theraghavraman.github.io/leafcog/">Live site</a> &nbsp;|&nbsp; <a href="https://snapcraft.io/leafcog">Snap Store</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/leafcog/releases/latest">Download</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/leafcog">Source</a></p>
     </td>
   </tr>
   <tr>
@@ -64,10 +64,10 @@ I also build browser tools and Python services for moving, validating, and searc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://theraghavraman.github.io/omni_suite_light/"><img src="./assets/projects/omniconverter.svg" width="100%" alt="OmniConverter Studio, open the live app" /></a>
-      <p>A private file and data toolkit for PDF, OCR, media and format conversion in the browser, with optional local Python and desktop engines.</p>
-      <p><sub>JavaScript, Python, Electron</sub></p>
-      <p><a href="https://theraghavraman.github.io/omni_suite_light/">Open the app</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/omni_suite_light">Source</a></p>
+      <a href="https://theraghavraman.github.io/omni-suite/"><img src="./assets/projects/omni-suite.svg" width="100%" alt="Omni Suite, open its website" /></a>
+      <p>A native Android and Mac app with 28 offline file tools: PDF, Office, photo, video, audio, ebooks, data, QR codes and archives. Heavy work runs on native engines, and nothing is uploaded.</p>
+      <p><sub>Dart, Flutter, PDFium, FFmpeg, GitHub Actions</sub></p>
+      <p><a href="https://theraghavraman.github.io/omni-suite/">Live site</a> &nbsp;|&nbsp; <a href="https://github.com/theraghavraman/omni-suite">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://theraghavraman.github.io/space/"><img src="./assets/projects/space.svg" width="100%" alt="SPACE, open the live app" /></a>
@@ -82,7 +82,7 @@ I also build browser tools and Python services for moving, validating, and searc
 
 - **RAG Document Q&A** is a FastAPI service that combines FAISS vector search with BM25 to retrieve passages for answers with source citations. The Docker Compose demo was tested end to end with local models. [Source](https://github.com/theraghavraman/rag-document-qa-production) · [Retrieval code](https://github.com/theraghavraman/rag-document-qa-production/blob/main/app/vector_index.py) · [Local setup](https://github.com/theraghavraman/rag-document-qa-production#running-it)
 - **Graph RAG** answers lineage questions over a data catalog by walking a graph in DuckDB. In a benchmark of 1,080 scored answers with two local models, it was exactly right 53–72% of the time, against 19–35% for BM25 and vector retrieval. [Source](https://github.com/theraghavraman/graph-rag-model) · [Results](https://github.com/theraghavraman/graph-rag-model/blob/main/results/model-runs/COMPARISON.md)
-- **IDRA** records consented desktop sessions locally, aligns screen video with input events, and lets reviewers export task datasets for computer-use research. [Source and local setup](https://github.com/theraghavraman/IDRA#running-from-source)
+- **IDRA** records consented desktop sessions locally, aligns screen video with input events, and lets reviewers export task datasets for computer-use research. [Live site](https://theraghavraman.github.io/IDRA/) · [Source and local setup](https://github.com/theraghavraman/IDRA#running-from-source)
 - **Cognet** is a small desktop browser written in Rust with its own rendering engine. Its inspector explains which CSS rule won and how each box got its size. [Download](https://github.com/theraghavraman/cognet/releases/latest) · [Source](https://github.com/theraghavraman/cognet)
 
 <details>
@@ -92,8 +92,8 @@ I also build browser tools and Python services for moving, validating, and searc
     <li><a href="https://theraghavraman.github.io/sandbox/">Redmark Forge Sandbox</a>: steganography, cryptography and data encoding (<a href="https://github.com/theraghavraman/sandbox">source</a>)</li>
     <li><a href="https://theraghavraman.github.io/mindgames/">Mind Games</a>: Sudoku variants, logic puzzles and brain games (<a href="https://github.com/theraghavraman/mindgames">source</a>)</li>
     <li><a href="https://theraghavraman.github.io/riya/">Riya</a>: a chess site with bots, variants and 100,000 puzzles (<a href="https://github.com/theraghavraman/riya">source</a>)</li>
-    <li><a href="https://github.com/theraghavraman/sixfold">Sixfold</a>: 61 short brain-training games for the browser and Android</li>
-    <li><a href="https://github.com/theraghavraman/stillspace">Stillspace</a>: offline meditation, breathing and sleep sounds for Android</li>
+    <li><a href="https://theraghavraman.github.io/sixfold/">Sixfold</a>: 61 short brain-training games for the browser and Android (<a href="https://github.com/theraghavraman/sixfold">source</a>)</li>
+    <li><a href="https://theraghavraman.github.io/stillspace/">Stillspace</a>: offline meditation, breathing and sleep sounds for Android (<a href="https://github.com/theraghavraman/stillspace">source</a>)</li>
   </ul>
 </details>
 

@@ -42,7 +42,7 @@ At work I build and maintain ETL pipelines: scheduled loads, file processing, hi
 - **Leafcog** is built on the open-source [PDFKraft](https://github.com/kompheak7711/PDFKraft). I added exact-resolution capture of pages and regions, and a browser extension that captures web pages. Rust. [Website](https://theraghavraman.github.io/leafcog/) · [Snap Store](https://snapcraft.io/leafcog) · [Source](https://github.com/theraghavraman/leafcog)
 - **Omni Suite** handles PDF, Office, photo, video, audio, ebooks, data, QR codes and archives on native engines, with no uploads. Flutter. [Website](https://theraghavraman.github.io/omni-suite/) · [Source](https://github.com/theraghavraman/omni-suite)
 - **IDRA** records consented desktop sessions, lines up the video with input events, and exports task datasets for computer-use research. Python. [Website](https://theraghavraman.github.io/IDRA/) · [Source](https://github.com/theraghavraman/IDRA)
-- **Cognet** is a small desktop browser with its own rendering engine. Its inspector explains which CSS rule won and how each box got its size. Rust. [Download](https://github.com/theraghavraman/cognet/releases/latest) · [Source](https://github.com/theraghavraman/cognet)
+- **CoGgg** is a small desktop browser with its own rendering engine. Its inspector explains which CSS rule won and how each box got its size. Rust. [Download](https://github.com/theraghavraman/coggg/releases/latest) · [Source](https://github.com/theraghavraman/coggg)
 
 ## Learn and play
 

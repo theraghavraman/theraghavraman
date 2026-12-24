@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://theraghavraman.github.io/the_raghav_raman/"><img src="./assets/v3/button-portfolio.svg" height="44" alt="Portfolio" /></a>
-  <a href="https://theraghavraman.github.io/the_raghav_raman/assets/Raghav-Raman-Resume.pdf?v=2026-12-24-coggg"><img src="./assets/v3/button-resume.svg" height="44" alt="Résumé (PDF)" /></a>
+  <a href="https://theraghavraman.github.io/the_raghav_raman/assets/Raghav-Raman-Resume.pdf?v=2026-12-24-js"><img src="./assets/v3/button-resume.svg" height="44" alt="Résumé (PDF)" /></a>
   <a href="https://linkedin.com/in/theraghavraman"><img src="./assets/v3/button-linkedin.svg" height="44" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0006-6026-0674"><img src="./assets/v3/button-orcid.svg" height="44" alt="ORCID" /></a>
 </p>
@@ -43,6 +43,7 @@ At work I build and maintain ETL pipelines: scheduled loads, file processing, hi
 - **Omni Suite** handles PDF, Office, photo, video, audio, ebooks, data, QR codes and archives on native engines, with no uploads. Flutter. [Website](https://theraghavraman.github.io/omni-suite/) · [Source](https://github.com/theraghavraman/omni-suite)
 - **IDRA** records consented desktop sessions, lines up the video with input events, and exports task datasets for computer-use research. Python. [Website](https://theraghavraman.github.io/IDRA/) · [Source](https://github.com/theraghavraman/IDRA)
 - **CoGgg** is a small desktop browser with its own rendering engine. Its inspector explains which CSS rule won and how each box got its size. Rust. [Download](https://github.com/theraghavraman/coggg/releases/latest) · [Source](https://github.com/theraghavraman/coggg)
+- **CoGgg JS** is the engine inside it. It runs JavaScript, TypeScript and WebAssembly, and compiles busy functions to machine code. It passes 82,499 of the 82,500 test262 runs it attempts. Rust. [Source](https://github.com/theraghavraman/coggg-js)
 
 ## Learn and play
 

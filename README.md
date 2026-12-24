@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://theraghavraman.github.io/the_raghav_raman/"><img src="./assets/v3/button-portfolio.svg" height="44" alt="Portfolio" /></a>
-  <a href="https://theraghavraman.github.io/the_raghav_raman/assets/Raghav-Raman-Resume.pdf?v=2026-12-24"><img src="./assets/v3/button-resume.svg" height="44" alt="Résumé (PDF)" /></a>
+  <a href="https://theraghavraman.github.io/the_raghav_raman/assets/Raghav-Raman-Resume.pdf?v=2026-12-24-coggg"><img src="./assets/v3/button-resume.svg" height="44" alt="Résumé (PDF)" /></a>
   <a href="https://linkedin.com/in/theraghavraman"><img src="./assets/v3/button-linkedin.svg" height="44" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0006-6026-0674"><img src="./assets/v3/button-orcid.svg" height="44" alt="ORCID" /></a>
 </p>
